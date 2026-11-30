@@ -1,0 +1,19 @@
+# Build & Distribution artifacts
+build/
+dist/
+*.dmg
+*.zip
+*.app
+*.appex
+*.iconset
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode / SwiftPM
+.build/
+*.xcodeproj
+xcuserdata/
